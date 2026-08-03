@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fightgame</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="lobby" class="panel">
+        <p class="eyebrow">CHOOSE YOUR ROLE</p>
+        <h1>Baker's World</h1>
+        <p>MahaSaver climbs the bakery to rescue Maha. Baker protects the kitchen with flying cakes.</p>
+        <div class="character-select">
+          <button class="character-card" data-character="MahaSaver"><span class="portrait maha-saver"></span><strong>MahaSaver</strong><small>Reach Maha · survive 3 hits</small></button>
+          <button class="character-card" data-character="Baker"><span class="portrait baker"></span><strong>Baker</strong><small>Throw cakes · stop MahaSaver</small></button>
+        </div>
+        <p id="selection-status" class="selection-status">Connecting…</p>
+      </section>
+      <section id="game-wrap" hidden>
+        <div class="status"><span id="connection">Waiting for the other player…</span><button id="sound-toggle" class="sound-toggle" aria-label="Toggle sound">Sound: on</button></div>
+        <canvas id="game" width="960" height="540"></canvas>
+        <div class="controls"><span id="role-controls"></span> Move: <kbd>A</kbd><kbd>D</kbd> or <kbd>←</kbd><kbd>→</kbd> · Jump: <kbd>W</kbd>/<kbd>↑</kbd> · <span id="attack-control">Attack: <kbd>Space</kbd></span></div>
+        <button id="restart" hidden>Play again</button>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
